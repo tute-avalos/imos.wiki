@@ -3,9 +3,9 @@
 ## Firmware
 El Firmware está planificado para estar listo a fines de enero 2017, contemplando las pruebas funcionales en una moto. Para ello, se ha separado el desarrollo en dos partes, la **API del Hardware** y la **Implementación de IMOS**.
 
-* **API del Hardware:** consta casi completamente de código escrito en lenguaje C. Tiene la intención de abstraer las funcionalidades de forma genérica del microcontrolador ATmeaga328P que se utiliza en el proyecto. Esta API, al abstraer de forma genérica algunas funcionalidades del micro, puede ser fácilmente adaptable a otros proyectos. Si bien, algunas funcionalidades fueron *"restringidas"* a cuestiones específicas del proyecto IMOS, esto no impide que puedan ser *recicladas* para otros proyectos.
+* **API del Hardware:** consta casi completamente de código escrito en lenguaje C. Tiene la intención de abstraer las funcionalidades de forma genérica del microcontrolador `ATmeaga328P` que se utiliza en el proyecto. Esta API, al abstraer de forma genérica algunas funcionalidades del micro, puede ser fácilmente adaptable a otros proyectos. Si bien, algunas funcionalidades fueron *"restringidas"* a cuestiones específicas del proyecto IMOS, esto no impide que puedan ser *recicladas* para otros proyectos.
 
-* **Implementación de IMOS:** escrita en C++, describe y rejunta la implementación propiamente dicha de IMOS. En primer lugar tiene una clase IMOS_API que es un wrapper de la API escrita en C. Así las diversas clases que controlan funciones específicas del proyecto, pueden tener acceso a ella en puro C++. Aprovechando las potencialidades de un lenguaje orientado a objetos. Lo cual supone, también, mayor velocidad en el desarrollo.
+* **Implementación de IMOS:** escrita en C++, describe y rejunta la implementación propiamente dicha de IMOS. En primer lugar tiene una clase `IMOS_API` que es un wrapper de la API escrita en C. Así las diversas clases que controlan funciones específicas del proyecto, pueden tener acceso a ella en puro C++. Aprovechando las potencialidades de un lenguaje orientado a objetos. Lo cual supone, también, mayor velocidad en el desarrollo.
 
 
 **NOTA:** El Firmware tiene un **deadline** para la última semana de enero 2017. De no ser así, el proyecto se verá en un retraso.
