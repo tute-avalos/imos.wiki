@@ -7,6 +7,9 @@ El Firmware está planificado para estar listo a fines de enero 2017, contemplan
 
 * **Implementación de IMOS:** escrita en C++, describe y rejunta la implementación propiamente dicha de IMOS. En primer lugar tiene una clase `HardwareAPI` que es un wrapper de la API escrita en C. Así las diversas clases que controlan funciones específicas del proyecto, pueden tener acceso a ella en puro C++. Aprovechando las potencialidades de un lenguaje orientado a objetos. Lo cual supone, también, mayor velocidad en el desarrollo.
 
+Aquí se deja una pequeño concepto gráfico del Firmware:
+
+[![IMOS Firmware concept](https://s30.postimg.org/xg4kcdigt/IMOS_Firmware_concept.png)](https://s30.postimg.org/6v21gtg3l/IMOS_Firmware_concept.png)
 
 **NOTA:** El Firmware tiene un **deadline** para la última semana de enero 2017. De no ser así, el proyecto se verá en un retraso.
 
