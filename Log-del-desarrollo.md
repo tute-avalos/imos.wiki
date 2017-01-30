@@ -12,3 +12,7 @@ El proyecto cuenta con 2 ó 3 features que están relacionadas con mediciones de
 
 Este módulo en particular es importante, ya que es transversal a los demás módulos que son individuales. Ya que el "Velocimetro" y el "Tacometro" seguro que utilizarán esta clase. Todavía falta decidir si la calse que se ocupará de la comunicación será transversal también o se utilizará un patron `MVC`, con *"V"* entre comillas, ya que no hay una *Vista* propiamente dicha. Entonce, si se decide encarar por es camino, habría una clase IMOS, que sería el controlador y el que haga la mayor capa de abstracción, el que haga el punto de enlace del back (firmware) con el front (la apk).
 
+### Pruebas con el Hardware y Tacómetro (30 ene 2017)
+Hasta el momento se hicieron pruebas sobre el hardware, corriendolo en la moto y haciendo mediciones de RPM y enlace bluetooth. Por medio del enlace bluetooth el Firmware nos daba su medición de RPM, satisfactoriamente, ya que podrían haberse ocurrido varios contratiempos. En especial, el ruido producido por el motor no logró hacer que se reseteara el µC ni se tuvo ningún problema con las funcionalidades probadas.
+El proyecto avanza con un poco de demora, pero se está en condiciones de empezar a diagramar la aplicación para Android.
+
